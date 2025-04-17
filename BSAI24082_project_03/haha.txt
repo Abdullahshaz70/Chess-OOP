@@ -1,0 +1,9 @@
+rnbqkbnr
+ppp--p-p
+--------
+------p-
+----p-P-
+--------
+PPPP-P-P
+RNBQ-K-R
+8
